@@ -11,10 +11,10 @@ Arrays store elements in contiguous indexed positions. They provide constant-tim
 
 ## Completed problems
 
-| Problem | Main idea | Complexity |
-| --- | --- | --- |
-| [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Sum each customer's row, tracking the largest total | `O(m * n)` time, `O(1)` extra space |
-| [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Add each value to the previous cumulative total | `O(n)` time, `O(1)` extra space when updating the output array in place |
+| Problem | Main idea | Complexity | C solution |
+| --- | --- | --- | --- |
+| [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Sum each customer's row, tracking the largest total | `O(m * n)` time, `O(1)` extra space | [1672_richest_customer_wealth.c](./1672_richest_customer_wealth.c) |
+| [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Add each value to the previous cumulative total | `O(n)` time, `O(n)` output space | [1480_running_sum_of_1d_array.c](./1480_running_sum_of_1d_array.c) |
 
 ## Practice checklist
 
